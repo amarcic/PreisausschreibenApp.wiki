@@ -9,7 +9,8 @@ scroll all the way down, click 'add a new section', then: section: cors, option:
 add to init object mode: 'cors', i.e. fetch( http://your.url?query&&string, {..., mode: 'cors', ... })
 ### Data Mocking
 * Mocky.io:   
-to enable CORS: add Custom Headers:   
+to enable CORS:   
+add Custom Headers:   
 Access-Control-Allow-Origin: *,   
 Access-Control-Allow-Headers: Content-Type   
 using fetch: add to init object: mode: 'cors' (see above)
