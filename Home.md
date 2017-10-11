@@ -14,6 +14,11 @@ add Custom Headers:
 Access-Control-Allow-Origin: *,   
 Access-Control-Allow-Headers: Content-Type   
 using fetch: add to init object: mode: 'cors' (see above)
+### Promises in React
+React-Promise npm Module: https://github.com/capaj/react-promise   
+how to render promise in react: https://gist.github.com/hex13/6d46f8b54631871ea8bf87576b635c49   
+display remote data using fetch: https://www.fullstackreact.com/30-days-of-react/day-16/
+
 
 
 
