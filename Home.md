@@ -1,6 +1,6 @@
 # Welcome to the PreisausschreibenApp wiki!
 
-##fetching Data
+## Fetching Data
 ### Enable CORS in CouchDB
 * in Futon go to Tools - Configuration:  
 httpd enable_cors = true  
