@@ -1,4 +1,7 @@
 # Welcome to the PreisausschreibenApp wiki!
+## ToDo
+* Authentification (for auth workflow with React Router 4 see: https://reacttraining.com/react-router/web/example/auth-workflow)
+
 
 ## Fetching Data
 ### Enable CORS in CouchDB
