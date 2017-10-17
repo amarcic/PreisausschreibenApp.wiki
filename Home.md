@@ -1,6 +1,7 @@
 # Welcome to the PreisausschreibenApp wiki!
 ## ToDo
 * Authentification (for auth workflow with React Router 4 see: https://reacttraining.com/react-router/web/example/auth-workflow)
+* Red Hat Init Script (incl. headers)
 
 
 ## Fetching Data
