@@ -27,6 +27,9 @@ using fetch: add to init object: mode: 'cors' (see above)
 ### Passing props into Routes in React Router 4 using render
 * https://stackoverflow.com/questions/44255415/passing-props-to-component-in-react-router-v4
 * https://reacttraining.com/react-router/web/api/Route/render-func
+### Ant Design
+* Ant's React Component: https://github.com/react-component
+* On styling react apps with ant design: https://medium.com/@yoniweisbrod/styling-react-applications-with-ant-design-92b742aab0b0
 
 
 
