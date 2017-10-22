@@ -29,7 +29,7 @@ using fetch: add to init object: mode: 'cors' (see above)
 * https://reacttraining.com/react-router/web/api/Route/render-func
 ### Ant Design
 * Ant's React Component: https://github.com/react-component
-* On styling react apps with ant design: https://medium.com/@yoniweisbrod/styling-react-applications-with-ant-design-92b742aab0b0
+* On styling react apps with ant design (+ pure react forms): https://medium.com/@yoniweisbrod/styling-react-applications-with-ant-design-92b742aab0b0
 
 
 
