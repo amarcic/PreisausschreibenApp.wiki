@@ -19,10 +19,10 @@ add Custom Headers:
 Access-Control-Allow-Origin: *,   
 Access-Control-Allow-Headers: Content-Type   
 using fetch: add to init object: mode: 'cors' (see above)
-### React
-## Higher Order Components (HOC)
+## React
+### Higher Order Components (HOC)
 * see: http://jamesknelson.com/structuring-react-applications-higher-order-components/ 
-## Promises in React
+### Promises in React
 * React-Promise npm Module: https://github.com/capaj/react-promise   
 * how to render promise in react: https://gist.github.com/hex13/6d46f8b54631871ea8bf87576b635c49   
 * display remote data using fetch: https://www.fullstackreact.com/30-days-of-react/day-16/
@@ -30,7 +30,7 @@ using fetch: add to init object: mode: 'cors' (see above)
 ### Passing props into Routes in React Router 4 using render
 * https://stackoverflow.com/questions/44255415/passing-props-to-component-in-react-router-v4
 * https://reacttraining.com/react-router/web/api/Route/render-func
-### Ant Design
+## Ant Design
 * Ant's React Component: https://github.com/react-component
 * On styling react apps with ant design (+ pure react forms): https://medium.com/@yoniweisbrod/styling-react-applications-with-ant-design-92b742aab0b0
 
