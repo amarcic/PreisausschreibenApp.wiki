@@ -4,6 +4,8 @@
 * Red Hat Init Script (incl. headers)
 * Fonts: suggestions by Arjan: calluna, https://typekit.com/fonts/calluna, https://typekit.com/fonts/calluna-sans
 * Ant theme customisation
+* Data Store
+* Abtraction of Data Fetching
 ## Fetching Data
 ### Enable CORS in CouchDB
 * in Futon go to Tools - Configuration:  
