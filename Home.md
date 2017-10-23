@@ -33,6 +33,7 @@ using fetch: add to init object: mode: 'cors' (see above)
 ## Ant Design
 * Ant's React Component: https://github.com/react-component
 * On styling react apps with ant design (+ pure react forms): https://medium.com/@yoniweisbrod/styling-react-applications-with-ant-design-92b742aab0b0
+* ant theme customisation (with less): https://medium.com/@GeoffMiller/how-to-customize-ant-design-with-react-webpack-the-missing-guide-c6430f2db10f
 
 
 
