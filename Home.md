@@ -25,8 +25,9 @@ using fetch: add to init object: mode: 'cors' (see above)
 * good overview on fetching data in React with fetch (promises): https://www.robinwieruch.de/react-fetching-data/
 ## React
 ### Higher Order Components (HOC)
-* see: http://jamesknelson.com/structuring-react-applications-higher-order-components/   
-and: https://www.robinwieruch.de/gentle-introduction-higher-order-components/
+see:   
+* http://jamesknelson.com/structuring-react-applications-higher-order-components/   
+* https://www.robinwieruch.de/gentle-introduction-higher-order-components/
 ### Conditional Rendering of React Components
 see: https://www.robinwieruch.de/conditional-rendering-react/
 ### Passing props into Routes in React Router 4 using render
