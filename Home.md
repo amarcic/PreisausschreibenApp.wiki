@@ -3,8 +3,7 @@
 * Authentification (for auth workflow with React Router 4 see: https://reacttraining.com/react-router/web/example/auth-workflow)
 * Red Hat Init Script (incl. headers)
 * Fonts: suggestions by Arjan: calluna, https://typekit.com/fonts/calluna, https://typekit.com/fonts/calluna-sans
-
-
+* Ant theme customisation
 ## Fetching Data
 ### Enable CORS in CouchDB
 * in Futon go to Tools - Configuration:  
