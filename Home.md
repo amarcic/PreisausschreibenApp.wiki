@@ -25,6 +25,7 @@ using fetch: add to init object: mode: 'cors' (see above)
 * how to render promise in react: https://gist.github.com/hex13/6d46f8b54631871ea8bf87576b635c49   
 * display remote data using fetch: https://www.fullstackreact.com/30-days-of-react/day-16/
 * good overview on fetching data in React with fetch (promises): https://www.robinwieruch.de/react-fetching-data/
+* higher oder components (HOC) for state management and data fetching: http://natpryce.com/articles/000814.html
 ## React
 ### Higher Order Components (HOC)
 see:   
