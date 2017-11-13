@@ -5,7 +5,12 @@
 * Fonts: suggestions by Arjan: calluna, https://typekit.com/fonts/calluna, https://typekit.com/fonts/calluna-sans
 * Ant theme customisation
 * Data Store
-* Abtraction of Data Fetching
+* Abtraction of Data Fetching (abstracted into a HoC, needs fine tuning and options)
+* Add CouchDb Queries to the Data Fetching HoC
+* Conect the Data Fetching HoC to CouchDB
+* Discuss Page Content with Team (likely 28.11.17 or 15.11.17)
+* Move Menu Item for Visualisations away from Top Menu
+* Card for Random Items from the Preisausschreiben Data Set
 ## Fetching Data
 ### Enable CORS in CouchDB
 * in Futon go to Tools - Configuration:  
