@@ -11,6 +11,7 @@
 * Discuss Page Content with Team (likely 28.11.17 or 15.11.17)
 * Move Menu Item for Visualisations away from Top Menu
 * Card for Random Items from the Preisausschreiben Data Set
+* Dynamic Data Display
 ## Fetching Data
 ### Enable CORS in CouchDB
 * in Futon go to Tools - Configuration:  
