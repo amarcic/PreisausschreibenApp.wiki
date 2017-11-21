@@ -2,13 +2,16 @@
 ## ToDo
 * Authentification (for auth workflow with React Router 4 see: https://reacttraining.com/react-router/web/example/auth-workflow)
 * Red Hat Init Script (incl. headers)
+* Connect CouchDB to ElasticSearch
+* Change PreisausschreibenApp to use ElasticSearch api
 * Fonts: suggestions by Arjan: calluna, https://typekit.com/fonts/calluna, https://typekit.com/fonts/calluna-sans
 * Ant theme customisation
 * Data Store
 * Abtraction of Data Fetching (abstracted into a HoC, needs fine tuning and options)
 * Add CouchDb Queries to the Data Fetching HoC
 * Conect the Data Fetching HoC to CouchDB
-* Discuss Page Content with Team (likely 28.11.17 or 15.11.17)
+* Discuss Page Content with Team (28.11.17, 11:00)
+* Prepare Topics for Extension of Project (Verlängerungsantrag)
 * Move Menu Item for Visualisations away from Top Menu
 * Card for Random Items from the Preisausschreiben Data Set
 * Dynamic Data Display
