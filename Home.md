@@ -10,6 +10,7 @@
 * Abtraction of Data Fetching (abstracted into a HoC, needs fine tuning and options)
 * Add CouchDb Queries to the Data Fetching HoC
 * Conect the Data Fetching HoC to CouchDB
+* Make Nice URLs for Data Pages
 * Discuss Page Content with Team (28.11.17, 11:00)
 * Prepare Topics for Extension of Project (Verlängerungsantrag)
 * Move Menu Item for Visualisations away from Top Menu
