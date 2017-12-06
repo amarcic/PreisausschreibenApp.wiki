@@ -50,6 +50,9 @@ see: https://www.robinwieruch.de/conditional-rendering-react/
 * Ant's React Component: https://github.com/react-component
 * On styling react apps with ant design (+ pure react forms): https://medium.com/@yoniweisbrod/styling-react-applications-with-ant-design-92b742aab0b0
 * ant theme customisation (with less): https://medium.com/@GeoffMiller/how-to-customize-ant-design-with-react-webpack-the-missing-guide-c6430f2db10f
+## ngrok Tunnel for React App
+* use: ngrok http 8080 -host-header="localhost:8080"  
+(to avoid Invalid Host Header error)
 
 
 
