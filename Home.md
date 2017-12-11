@@ -53,6 +53,11 @@ see: https://www.robinwieruch.de/conditional-rendering-react/
 ## ngrok Tunnel for React App
 * use: ngrok http 8080 -host-header="localhost:8080"  
 (to avoid Invalid Host Header error)
+## ElasticSearch
+* ElasticSearch is available at the CCeH in version 1.3 (very old)
+* CouchDB River Plugin is available for ES 1.3: https://github.com/elastic/elasticsearch-river-couchdb
+* Rivers are deprecated, so future maintenance is implied when using a river plugin
+* Alternative to River Plugins is Logstash: https://www.elastic.co/guide/en/logstash/current/plugins-inputs-couchdb_changes.html
 
 
 
