@@ -58,6 +58,8 @@ see: https://www.robinwieruch.de/conditional-rendering-react/
 * CouchDB River Plugin is available for ES 1.3: https://github.com/elastic/elasticsearch-river-couchdb
 * Rivers are deprecated, so future maintenance is implied when using a river plugin
 * Alternative to River Plugins is Logstash: https://www.elastic.co/guide/en/logstash/current/plugins-inputs-couchdb_changes.html
+* Connecting CouchDB to ElasticSearch in January
+* Looking for Mock ES API to test the App
 
 
 
