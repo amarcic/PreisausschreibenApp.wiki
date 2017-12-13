@@ -16,6 +16,7 @@
 * Move Menu Item for Visualisations away from Top Menu
 * Card for Random Items from the Preisausschreiben Data Set
 * Dynamic Data Display
+* Server Configuration: for dynamic routes to still find the bundle.js (for now path is absolute in index.html)
 ## Fetching Data
 ### Enable CORS in CouchDB
 * in Futon go to Tools - Configuration:  
