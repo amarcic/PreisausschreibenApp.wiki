@@ -65,9 +65,10 @@ see: https://www.robinwieruch.de/conditional-rendering-react/
 * Suchergebnisse: Links zu den Daten dürfen nicht an optionale Werte gebunden sein (Preisausschreiben: sind Ausschreibungen optional? Personen: Nachnahmen optional?)
 * Bug: wenn man von der Landingpage zur Suchseite wechselt, wird in der Suchbox die Kollectionsauswahl zurück auf Preisausschreiben gestellt, der vorher verwendete Wert aber beibehalten. Konsistent machen.
 * Collapsable Headlines for Data Display
-* Use Modal for when displaying Person Data from the Contest Overview Page
+* Use Modal for when displaying Person Data from the Contest Overview Page (ContestPage Component needs to be stateful)
+* ContestPage Component needs to be broken down to smaller Components and recomposed from them
 * Events and Participants need to be filterable
-* Display all Data for a Part of the Competition in context 
+* Display all Data for a Part of the Competition in context
 
 
 
