@@ -63,7 +63,11 @@ see: https://www.robinwieruch.de/conditional-rendering-react/
 * Looking for Mock ES API to test the App
 ## UI (React AntDesign)
 * Suchergebnisse: Links zu den Daten dürfen nicht an optionale Werte gebunden sein (Preisausschreiben: sind Ausschreibungen optional? Personen: Nachnahmen optional?)
-* Bug: wenn man von der Landingpage zur Suchseite wechselt, wird in der Suchbox die Kollectionsauswahl zurück auf Preisausschreiben gestellt, der vorher verwendete Wert aber beibehalten. Konsistent machen. 
+* Bug: wenn man von der Landingpage zur Suchseite wechselt, wird in der Suchbox die Kollectionsauswahl zurück auf Preisausschreiben gestellt, der vorher verwendete Wert aber beibehalten. Konsistent machen.
+* Collapsable Headlines for Data Display
+* Use Modal for when displaying Person Data from the Contest Overview Page
+* Events and Participants need to be filterable
+* Display all Data for a Part of the Competition in context 
 
 
 
