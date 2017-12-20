@@ -69,6 +69,7 @@ see: https://www.robinwieruch.de/conditional-rendering-react/
 * ContestPage Component needs to be broken down to smaller Components and recomposed from them
 * Events and Participants need to be filterable
 * Display all Data for a Part of the Competition in context
+* Make Participants on the ContestPage a Table (instead of List) to make it filterable and sortable 
 
 
 
