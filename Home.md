@@ -63,6 +63,10 @@ see: https://www.robinwieruch.de/conditional-rendering-react/
 * on CouchDB changes feed: http://guide.couchdb.org/draft/notifications.html
 * Connecting CouchDB to ElasticSearch in January
 * Looking for Mock ES API to test the App
+* planned workflow (after meeting with Gioele):
+1. ElasticSearch 1.7.x will be installed in 2.2018
+2. local couch2elastic4sync installation to test indexing of couchdb data with ElasticSearch 
+3. when workflow is established, we'll make cron job to automate the task  
 ## UI (React AntDesign)
 * Bug: wenn man von der Landingpage zur Suchseite wechselt, wird in der Suchbox die Kollectionsauswahl zurück auf Preisausschreiben gestellt, der vorher verwendete Wert aber beibehalten. Konsistent machen.
 * Collapsable Headlines for Data Display
