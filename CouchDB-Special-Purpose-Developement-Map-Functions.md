@@ -18,3 +18,15 @@ emit(1,1)}
 );
 }
 }`
+
+### Same as above; only unique contests ###
+`function(doc) {
+	if(doc.type==="preisausschreiben"&&doc.reduzierteErfassung===true) {
+		for (var i = 0; i < doc.auszeichnungen.length; i++) {
+			if (doc.auszeichnungen[i].auszeichnungsarten.length>=1&&doc.auszeichnungen[i].platzierungen.length<1) {
+				emit(1, doc.quellen.map( function( quelle ) { return quelle.quellenangabe; } ));
+				break;
+			}
+		}
+	}
+  }`
