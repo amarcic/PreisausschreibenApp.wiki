@@ -56,7 +56,9 @@ und dort steht:
 zu Erlang Heart:
 http://erlang.org/doc/man/heart.html
 
-
+## PID-File
+path: PID_FILE=/var/local/couchdb/var/run/couchdb/couchdb.pid
+getestet: die aktuelle Prozess-Id wird korrekt eingetragen.
 
 ## relevant related info/issues:
 https://issues.apache.org/jira/browse/COUCHDB-1917  
