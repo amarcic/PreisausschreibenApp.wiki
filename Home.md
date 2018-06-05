@@ -1,7 +1,7 @@
 # Welcome to the PreisausschreibenApp wiki!
 ## ToDo
-* Authentification (for auth workflow with React Router 4 see: https://reacttraining.com/react-router/web/example/auth-workflow)
-* Red Hat Init Script (incl. headers)
+* Authentification (for auth workflow with React Router 4 see: https://reacttraining.com/react-router/web/example/auth-workflow) (not needed)
+* Red Hat Init Script (incl. headers) (done)
 * Connect CouchDB to ElasticSearch
 * Change PreisausschreibenApp to use ElasticSearch api
 * Fonts: suggestions by Arjan: calluna, https://typekit.com/fonts/calluna, https://typekit.com/fonts/calluna-sans
