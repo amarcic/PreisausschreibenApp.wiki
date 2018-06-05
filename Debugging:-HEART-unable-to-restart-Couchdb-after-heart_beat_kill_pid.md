@@ -11,11 +11,11 @@ Normalfall: Sonntag auf Montag zwischen 00:00 und 1:00
 ## configuration files
 ### couchdb
 
-file for default configuration
+file for default configuration  
 /var/local/couchdb/etc/couchdb/default.ini
 
-file for local(custom) configuration (changes to default.ini)
-/var/local/couchdb/etc/couchdb/local.ini
+file for local(custom) configuration (changes to default.ini)  
+/var/local/couchdb/etc/couchdb/local.ini  
 [hier kann man u.a. logging auf debug level schalten; auch einzelne Module; aber ich vermute, dass Erlang kein 'Modul' von couchdb ist]
 
 
