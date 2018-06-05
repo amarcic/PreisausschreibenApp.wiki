@@ -22,7 +22,7 @@ file for local(custom) configuration (changes to default.ini)
 ### Erlang Start (and error log), HEART und RESTART Einstellungen
 einige Informationen aus /var/local/couchdb/bin/couchdb
 
-start_memsup false \
+>start_memsup false \
      start_cpu_sup false \
      disk_space_check_interval 1 \
      disk_almost_full_threshold 1"
