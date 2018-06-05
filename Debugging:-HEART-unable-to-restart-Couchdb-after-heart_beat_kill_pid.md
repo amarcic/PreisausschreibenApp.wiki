@@ -5,8 +5,8 @@ Normalfall: Sonntag auf Montag zwischen 00:00 und 1:00
 
 ## Konfiguration:
 
-Version: CouchDB 1.6.1
-Erlang: R4B01
+* Version: CouchDB 1.6.1
+* Erlang: R4B01
 
 ## configuration files
 ### couchdb
@@ -19,7 +19,7 @@ file for local(custom) configuration (changes to default.ini)
 [hier kann man u.a. logging auf debug level schalten; auch einzelne Module; aber ich vermute, dass Erlang kein 'Modul' von couchdb ist]
 
 
-Erlang Start (and error log), HEART und RESTART Einstellungen
+### Erlang Start (and error log), HEART und RESTART Einstellungen
 einige Informationen aus /var/local/couchdb/bin/couchdb
 
 start_memsup false \
@@ -50,8 +50,8 @@ Dann gibt es noch /var/local/couchdb/etc/default/couchdb
 
 dort steht
 
-couchdb_RESPWN_TIMEOUT=5
-(# Sourced by init script for configuration)
+>couchdb_RESPWN_TIMEOUT=5
+>(# Sourced by init script for configuration)
 
 
 
