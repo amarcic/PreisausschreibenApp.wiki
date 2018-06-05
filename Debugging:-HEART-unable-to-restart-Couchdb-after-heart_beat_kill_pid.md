@@ -57,7 +57,7 @@ zu Erlang Heart:
 http://erlang.org/doc/man/heart.html
 
 ## PID-File
-path: PID_FILE=/var/local/couchdb/var/run/couchdb/couchdb.pid
+path: PID_FILE=/var/local/couchdb/var/run/couchdb/couchdb.pid  
 getestet: die aktuelle Prozess-Id wird korrekt eingetragen.
 
 ## relevant related info/issues:
