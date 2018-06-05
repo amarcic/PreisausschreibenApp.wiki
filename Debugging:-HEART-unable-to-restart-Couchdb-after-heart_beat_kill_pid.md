@@ -11,7 +11,7 @@ no trace of the regular crashes
 (but you can see when couchdb gets started, so the pattern mentioned above can be retraced)  
 
 in couchdb.stderr  
-(sample)
+(old sample since I do not know where the new logs go)
 >heart_beat_kill_pid = 603  
 heart_beat_timeout = 11  
 heart: Mon May 14 21:11:21 2018: heart-beat time-out.  
