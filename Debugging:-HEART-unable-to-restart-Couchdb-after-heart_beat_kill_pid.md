@@ -45,15 +45,21 @@ STDERR_FILE=couchdb.stderr
 STDOUT_FILE=couchdb.stdout
 
 An dieser Stelle ist RESPAWN_TIMEOUT=0
-
-Dann gibt es noch /var/local/couchdb/etc/default/couchdb
-
-dort steht
-
+hier wird empfohlen, den Wert von RESPAWN_TIMEOUT auf 5 zu setzen: https://stackoverflow.com/questions/4488489/couchdb-heart-beat-time-out
+Es gibt aber noch /var/local/couchdb/etc/default/couchdb
+und dort steht
 >couchdb_RESPWN_TIMEOUT=5
 >(# Sourced by init script for configuration)
+
+-> man könnte also mal versuchen, diesen Wert auf 5 zu setzen. Nach meinem Verständnis wäre das eine sehr 'oberflächliche' Lösung, aber den Versuch wert.
+
+zu Erlang Heart
+http://erlang.org/doc/man/heart.html
 
 
 
 ## relevant info on this issue
 https://issues.apache.org/jira/browse/COUCHDB-1917
+
+## random observations:
+wir haben die ursprünglichen Erfolgs- und Fehlermeldungen im init-Skript teilweise auskommentiert (habe ich wieder geändert, aber die Änderung nicht von Cogel in /etc/init.d/ übertragen lassen). Auch in anderen Konfigurationsfiles werden SCRIPT_OK, SCRIPT_ERROR, etc verwendet.
