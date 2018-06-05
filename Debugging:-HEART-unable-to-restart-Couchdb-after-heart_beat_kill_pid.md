@@ -22,27 +22,27 @@ file for local(custom) configuration (changes to default.ini)
 ### Erlang Start (and error log), HEART und RESTART Einstellungen
 einige Informationen aus /var/local/couchdb/bin/couchdb
 
->start_memsup false \
-     start_cpu_sup false \
-     disk_space_check_interval 1 \
-     disk_almost_full_threshold 1"
-ERL_START_OPTIONS="$ERL_OS_MON_OPTIONS -sasl errlog_type error +K true +A 4"
-HEART_BEAT_TIMEOUT=11
-HEART_COMMAND="/var/local/couchdb/bin/couchdb -k"
-INTERACTIVE=false
-KILL=false
-PLUGINS_DIR=/var/local/couchdb/lib/couchdb/plugins
-LOCAL_CONFIG_DIR=/var/local/couchdb/etc/couchdb/local.d
-LOCAL_CONFIG_FILE=/var/local/couchdb/etc/couchdb/local.ini
-PID_FILE=/var/local/couchdb/var/run/couchdb/couchdb.pid
-RECURSED=false
-RESET_CONFIG=true
-RESPAWN_TIMEOUT=0
-SCRIPT_ERROR=1
-SCRIPT_OK=0
-SHUTDOWN=false
-STDERR_FILE=couchdb.stderr
-STDOUT_FILE=couchdb.stdout
+>start_memsup false \  
+     start_cpu_sup false \  
+     disk_space_check_interval 1 \  
+     disk_almost_full_threshold 1"  
+ERL_START_OPTIONS="$ERL_OS_MON_OPTIONS -sasl errlog_type error +K true +A 4"  
+HEART_BEAT_TIMEOUT=11  
+HEART_COMMAND="/var/local/couchdb/bin/couchdb -k"  
+INTERACTIVE=false  
+KILL=false  
+PLUGINS_DIR=/var/local/couchdb/lib/couchdb/plugins  
+LOCAL_CONFIG_DIR=/var/local/couchdb/etc/couchdb/local.d  
+LOCAL_CONFIG_FILE=/var/local/couchdb/etc/couchdb/local.ini  
+PID_FILE=/var/local/couchdb/var/run/couchdb/couchdb.pid  
+RECURSED=false  
+RESET_CONFIG=true  
+RESPAWN_TIMEOUT=0  
+SCRIPT_ERROR=1  
+SCRIPT_OK=0  
+SHUTDOWN=false  
+STDERR_FILE=couchdb.stderr  
+STDOUT_FILE=couchdb.stdout  
 
 An dieser Stelle ist RESPAWN_TIMEOUT=0  
 hier wird empfohlen, den Wert von RESPAWN_TIMEOUT auf 5 zu setzen: https://stackoverflow.com/questions/4488489  /couchdb-heart-beat-time-out  
