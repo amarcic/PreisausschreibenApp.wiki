@@ -45,15 +45,15 @@ STDERR_FILE=couchdb.stderr
 STDOUT_FILE=couchdb.stdout
 
 An dieser Stelle ist RESPAWN_TIMEOUT=0  
-hier wird empfohlen, den Wert von RESPAWN_TIMEOUT auf 5 zu setzen: https://stackoverflow.com/questions/4488489/couchdb-heart-beat-time-out
-Es gibt aber noch /var/local/couchdb/etc/default/couchdb
-und dort steht
+hier wird empfohlen, den Wert von RESPAWN_TIMEOUT auf 5 zu setzen: https://stackoverflow.com/questions/4488489  /couchdb-heart-beat-time-out  
+Es gibt aber noch /var/local/couchdb/etc/default/couchdb  
+und dort steht:  
 >couchdb_RESPWN_TIMEOUT=5
 >(# Sourced by init script for configuration)
 
 -> man könnte also mal versuchen, diesen Wert auf 5 zu setzen. Nach meinem Verständnis wäre das eine sehr 'oberflächliche' Lösung, aber den Versuch wert.
 
-zu Erlang Heart
+zu Erlang Heart:
 http://erlang.org/doc/man/heart.html
 
 
