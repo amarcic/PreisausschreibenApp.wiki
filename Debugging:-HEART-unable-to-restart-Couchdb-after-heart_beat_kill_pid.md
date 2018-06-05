@@ -83,12 +83,12 @@ getestet: die aktuelle Prozess-Id wird korrekt eingetragen.
 https://issues.apache.org/jira/browse/COUCHDB-1917  
 fix from this discussion: https://build.opensuse.org/package/view_file/server:database/couchdb/couchdb-1.6.1-fix-restart.patch?rev=bd081d78379f6ef4ccf2ce96b0bf5aee
 
+erlang crash dump info
+http://erlang.org/doc/apps/erts/crash_dump.html
+
 ## maybe relevant, maybe not
 the original reason heart was used by couchdb and how it did not work as expected (2007)  
 http://jan.prima.de/plok/archives/111-Standing-in-the-way-of-control-and-looking-for-help.html
-
-erlang crash dump info
-http://erlang.org/doc/apps/erts/crash_dump.html
 
 ## random observations:
 wir haben die ursprünglichen Erfolgs- und Fehlermeldungen im init-Skript teilweise auskommentiert (habe ich wieder geändert, aber die Änderung nicht von Cogel in /etc/init.d/ übertragen lassen). Auch in anderen Konfigurationsfiles werden SCRIPT_OK, SCRIPT_ERROR, etc verwendet.
