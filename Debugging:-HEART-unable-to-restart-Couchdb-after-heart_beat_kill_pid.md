@@ -2,7 +2,7 @@
 
 ## crash
 
-Regelmäßig mit Abweichungen
+Regelmäßig mit Abweichungen  
 Normalfall: Sonntag auf Montag zwischen 00:00 und 1:00
 
 ## Logs
@@ -83,7 +83,7 @@ getestet: die aktuelle Prozess-Id wird korrekt eingetragen.
 https://issues.apache.org/jira/browse/COUCHDB-1917  
 fix from this discussion: https://build.opensuse.org/package/view_file/server:database/couchdb/couchdb-1.6.1-fix-restart.patch?rev=bd081d78379f6ef4ccf2ce96b0bf5aee
 
-erlang crash dump info
+## How to Interpret the Erlang Crash Dumps
 http://erlang.org/doc/apps/erts/crash_dump.html
 
 ## maybe relevant, maybe not
