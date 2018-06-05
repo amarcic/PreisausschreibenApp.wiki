@@ -1,7 +1,26 @@
+
+
 ## crash
 
 Regelmäßig mit Abweichungen
 Normalfall: Sonntag auf Montag zwischen 00:00 und 1:00
+
+## Logs
+/var/local/couchdb/var/log/couchdb/couch.log  
+no trace of the regular crashes  
+(but you can see when couchdb gets started, so the pattern mentioned above can be retraced)  
+
+in couchdb.stderr  
+(sample)
+>heart_beat_kill_pid = 603  
+heart_beat_timeout = 11  
+heart: Mon May 14 21:11:21 2018: heart-beat time-out.  
+heart: Mon May 14 21:11:22 2018: Executed "/var/local/couchdb/bin/couchdb -k". Terminating.  
+
+>heart_beat_kill_pid = 17572  
+heart_beat_timeout = 11  
+heart: Tue May 15 15:21:00 2018: Erlang has closed.  
+heart: Tue May 15 15:21:01 2018: Executed "/var/local/couchdb/bin/couchdb -k". Terminating.  
 
 ## Konfiguration:
 
