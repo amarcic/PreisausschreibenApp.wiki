@@ -70,7 +70,7 @@ hier wird empfohlen, den Wert von RESPAWN_TIMEOUT auf 5 zu setzen: https://stack
 Es gibt aber noch /var/local/couchdb/etc/default/couchdb  
 und dort steht:  
 >COUCHDB_RESPAWN_TIMEOUT=5
->(# Sourced by init script for configuration)
+>(# Sourced by init script for configuration)  
 )
 
 zu Erlang Heart:
