@@ -25,7 +25,8 @@ heart: Tue May 15 15:21:01 2018: Executed "/var/local/couchdb/bin/couchdb -k". T
 ## Konfiguration:
 
 * Version: CouchDB 1.6.1
-* Erlang: R4B01
+* Erlang: R4B01 (in /var/local/couchdb/lib/erlang von mir kompiliert und installiert)
+
 
 ## configuration files
 ### couchdb
