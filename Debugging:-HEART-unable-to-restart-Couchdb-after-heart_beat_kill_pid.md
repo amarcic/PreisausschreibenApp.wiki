@@ -64,8 +64,8 @@ SHUTDOWN=false
 STDERR_FILE=couchdb.stderr  
 STDOUT_FILE=couchdb.stdout  
 
-****
-veraltet: setting RESPAWN_TIMEOUT=5 in /var/local/couchdb/bin/couchdb did not solve the problem
+**setting RESPAWN_TIMEOUT=5 in /var/local/couchdb/bin/couchdb did not solve the problem**
+veraltet:
 I have set (06.06.18) RESPAWN_TIMEOUT=5 in /var/local/couchdb/bin/couchdb 
 (An dieser Stelle ist RESPAWN_TIMEOUT=0  
 hier wird empfohlen, den Wert von RESPAWN_TIMEOUT auf 5 zu setzen: https://stackoverflow.com/questions/4488489  /couchdb-heart-beat-time-out  
