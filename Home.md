@@ -77,7 +77,8 @@ see: https://www.robinwieruch.de/conditional-rendering-react/
 * Display all Data for a Part of the Competition in context
 * Make Participants on the ContestPage a Table (instead of List) to make it filterable and sortable
 ## Data Visualization
-###Maps
+Maps and Timelines to project data on
+### Maps
 *http://www.naturalearthdata.com/
 
 
