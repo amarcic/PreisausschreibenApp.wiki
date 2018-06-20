@@ -78,7 +78,7 @@ see: https://www.robinwieruch.de/conditional-rendering-react/
 * Make Participants on the ContestPage a Table (instead of List) to make it filterable and sortable
 ## Data Visualization
 ###Maps
-http://www.naturalearthdata.com/
+*http://www.naturalearthdata.com/
 
 
 
