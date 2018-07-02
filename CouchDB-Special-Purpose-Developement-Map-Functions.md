@@ -31,6 +31,7 @@ emit(1,1)}
 	}
   }`
 
+### tasks without association to subcompetitions ###
 >function(doc) {
 if(doc.type==="preisausschreiben"&&doc.hasOwnProperty('wettbewerbsgliederung'))
   if( doc.aufgaben.filter( function (a) { return ( !a.hasOwnProperty('wettbewerbskontext') );  }  ).length > 0 ) { emit(null, 1); }
