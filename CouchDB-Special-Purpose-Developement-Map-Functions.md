@@ -36,3 +36,11 @@ emit(1,1)}
 if(doc.type==="preisausschreiben"&&doc.hasOwnProperty('wettbewerbsgliederung'))
   if( doc.aufgaben.filter( function (a) { return ( !a.hasOwnProperty('wettbewerbskontext') );  }  ).length > 0 ) { emit(null, 1); }
 }
+
+### Members of the jury without association with subcompetition ###
+>function(doc) {
+if (doc.type === "preisausschreiben" ) {
+  if (doc.hasOwnProperty('wettbewerbsgliederung') && doc.hasOwnProperty('beteiligte') ) {
+   doc.beteiligte.forEach( function (b) { if(b.rolle.indexOf('Jurymitglied')>-1 && !b.hasOwnProperty('wettbewerbskontext')) { emit(null, 1); } }  );
+ }}
+}
