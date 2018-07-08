@@ -4,6 +4,7 @@
 
 Regelmäßig mit Abweichungen  
 Normalfall: Sonntag auf Montag zwischen 00:00 und 1:00
+crash seems to happen at exacty 00:30. Indicates it is a scheduled event causing it.
 
 ## Logs
 /var/local/couchdb/var/log/couchdb/couch.log  
