@@ -68,6 +68,10 @@ SHUTDOWN=false
 STDERR_FILE=couchdb.stderr  
 STDOUT_FILE=couchdb.stdout  
 
+**setting HEART_BEAT_TIMEOUT from 11 to 360 seconds
+I have changed the value of HEART_BEAT_TIMEOUT in /var/local/couchdb/bin/couchdb from 11 to 360 (17.07.2018)
+Mail from Cogel hat angedeutet, dass ein Heart_Beat_Timeout von 11 Sekunden zu kurz sein könnte
+
 **setting RESPAWN_TIMEOUT=5 in /var/local/couchdb/bin/couchdb did not solve the problem**
 veraltet:
 I have set (06.06.18) RESPAWN_TIMEOUT=5 in /var/local/couchdb/bin/couchdb 
