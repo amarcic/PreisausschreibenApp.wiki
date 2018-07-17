@@ -103,3 +103,15 @@ http://jan.prima.de/plok/archives/111-Standing-in-the-way-of-control-and-looking
 
 ## random observations:
 wir haben die ursprünglichen Erfolgs- und Fehlermeldungen im init-Skript teilweise auskommentiert (habe ich wieder geändert, aber die Änderung nicht von Cogel in /etc/init.d/ übertragen lassen). Auch in anderen Konfigurationsfiles werden SCRIPT_OK, SCRIPT_ERROR, etc verwendet.
+
+>Heart Beat... das klingt nach einem Cluster... Haben Sie den Heartbeat Timeout wirklich auf 11 Sekunden gestellt?
+
+Ihnen ist schon klar, daß es auf VMs schon mal zu mehr oder weniger langen 'Hängern' kommen kann? Meist passiert das, wenn eine VM migriert wird oder wenn ein Snapshot angelegt bzw. aufgelöst wird (letzteres geschieht auch, wenn eine VM migriert wird). Unsere Umgebung ist z.B. so konfiguriert, daß zwecks Lastverteilung in einem VMware Cluster (i.d.R. zwischen 3 und 7 Hosts) Gäste automatisch zwischen ESX Hosts verschoben werden.
+
+Auch das normale Scheduling von VMware kann hin und wieder zu Latenzen führen, die die Uhr in der VM kurz aus dem Takt werfen. Einfach durch die Umschaltzeiten zwichen den VMs. Besonders wenn der darunter liegende ESX Host unter Last ist.
+So ein Heartbeat funktioniert häufig über das Schreiben von Zeitmarken auf Platte.
+Wenn die Uhr nun außer Tritt gerät und dann durch NTP korrigiert wird, kann das durchaus zu 'Zeitsprüngen' bzw. Differenzen zwischen zuletzt geschriebenem Timestamp und aktueller Zeit führen. Wenn dann der Timeout zu knapp konfiguriert ist....
+
+Und ... das könnte Sie treffen... einmal wöchentlich (mehr schaffen wir mengenmäßig nicht) werden die VMs per TSM4VE für Desaster Recovery gesichert. Das erfolgt, so weit ich das in VMware erkennen kann, in der Nacht von Sonntag auf Montag. Dazu wird ein Snapshot der VM angelegt und per Change Block Tracking incrementell gesichert. Danach wird der Snapshot wieder aufgelöst. Es ist durchaus möglich, das VMs bzw. einzelne Anwendungen dann verzögert reagieren. Je nach Menge der Änderungen auf den Disks einer VM kann das Auflösen des Snapshots mehrere Minuten dauern. Ein Snapshot bei VMware ist quasi ein Transaktionslog, in das die Änderungen der Platte zwischengespeichert werden, während die eigentliche Disk eingefroren ist. Dieses Log wird dann incrementell in die Disk überführt. In der Endphase kann es dann zu Hängern im Bereich von mehreren Sekunden kommen.
+
+Wir hatten früher (vor VMware) das Mailsystem in einem HA-Cluster in Betrieb. Da waren die Timeouts eher im Bereich von 30 bis 60 Sekunden angesiedelt. Mit Retry-Option um der Anwendung eine Chance zu geben auch zu erkennen, ob der gerade blockierte Host sich wieder erholt hat. Bei kürzeren Timeouts haben die Cluster Member sich zu häufig gegenseitig abgeschossen. 
