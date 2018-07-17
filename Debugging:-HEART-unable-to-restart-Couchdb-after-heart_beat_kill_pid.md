@@ -11,6 +11,9 @@ Normalfall: Sonntag auf Montag zwischen 00:00 und 1:00
 no trace of the regular crashes  
 (but you can see when couchdb gets started, so the pattern mentioned above can be retraced)  
 
+erlang crash dump
+//var/local/couchdb/bin/erl_crash.dump
+
 in couchdb.stderr  
 (old sample since I do not know where the new logs go)
 >heart_beat_kill_pid = 603  
