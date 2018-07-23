@@ -90,6 +90,7 @@ path: /var/local/couchdb/var/run/couchdb/couchdb.pid
 getestet: die aktuelle Prozess-Id wird korrekt eingetragen.
 
 ## relevant related info/issues:
+raising the heart beat timeout seems to have helped to avoid couchdb's silent crashing. But what has not been solved is the question why the process is not respawned after the crash. Most probably the following descibes the reason and provides a fix:
 >I believe I have finally figured out the root cause of this. It's the exec 1>& line in the start_couchdb function in /usr/bin/couchdb (bin/couchdb.tpl.in in the source tree). This closes STDOUT, but then if the erlang process crashes or is killed via couchdb -k, it proceeds to the next bit of code which attempts to cat the message Apache CouchDB crashed to STDOUT, and fails because it's already closed. At this point bash attempts to write cat: standard output: Bad file descriptor to STDERR before quitting altogether due to the -e option at the top of the script; however noone ever sees that error because STDERR is also closed by the exec 2>&- line.
 
 >This reinforces my belief that it's very often bad practice to close STDOUT/STDERR or redirect them to /dev/null since this can hide critical issues.
@@ -103,7 +104,7 @@ getestet: die aktuelle Prozess-Id wird korrekt eingetragen.
 
 >Of course this doesn't solve the underlying problem that erlang sometimes mysteriously hangs/dies, but at least it ensures the bandaid will work.
 
->BTW whilst increasing the heartbeat timeout will decrease CouchDB's sensitivity to system-level "jitter", it will also mean it takes longer to recover when things really go wrong.
+>BTW whilst increasing the heartbeat timeout will decrease CouchDB's sensitivity to system-level "jitter", it will also mean it takes longer to recover when things really go wrong.  
 (source: https://issues.apache.org/jira/browse/COUCHDB-1917)
   
 fix from this discussion: https://build.opensuse.org/package/view_file/server:database/couchdb/couchdb-1.6.1-fix-restart.patch?rev=bd081d78379f6ef4ccf2ce96b0bf5aee
