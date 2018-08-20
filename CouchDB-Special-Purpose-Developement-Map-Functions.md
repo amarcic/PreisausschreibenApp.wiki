@@ -46,7 +46,7 @@ if (doc.type === "preisausschreiben" ) {
 }
 
 ### ausInst ###
-function(doc) {
+>function(doc) {
     if( doc.type === "preisausschreiben" ) {
         var temp = false;
         if ( doc.kommentare ) {
