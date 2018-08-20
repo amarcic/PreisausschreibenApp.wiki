@@ -95,7 +95,6 @@ if (doc.type === "preisausschreiben" ) {
 ### Check Members for multiple Ids ###
 >function(doc) {
     if( doc.type === "preisausschreiben" ) {
-
         for ( var i = 0; i < doc.beteiligte.length; i++ ) {
             if( doc.beteiligte[i].identifier.length > 1  ) {
                 emit( doc._id, doc.beteiligte[i].name);
@@ -113,3 +112,15 @@ for (i=0; i<doc.aufgaben.length;i++){
   if (doc.aufgaben[i].aufgabentyp === "Performance") {
   emit(null, i);
     }}}}}
+
+### Sources for Competitions with only Overview Data ('reduzierte Eingabe') ### 
+>function(doc) {
+	if(doc.type==="preisausschreiben"&&doc.reduzierteErfassung===true) {
+		for (var i = 0; i < doc.auszeichnungen.length; i++) {
+			if (doc.auszeichnungen[i].auszeichnungsarten.length>=1&&doc.auszeichnungen[i].platzierungen.length<1) {
+				emit(1, doc.quellen.map( function( quelle ) { return quelle.quellenangabe; } ));
+				break;
+			}
+		}
+	}
+  }
