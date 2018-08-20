@@ -78,3 +78,38 @@ if (doc.type === "preisausschreiben" ) {
    doc.auszeichnungen.forEach( function (t) { t.platzierungen.forEach( function(p) { p.platzierte.forEach( function(i) { emit(doc._id+i, 1); } ) }) } );
  }}
 }
+
+### Frequency of Members with a specific Role ###
+>function(doc) {
+  if (doc.type==="preisausschreiben") {
+    doc.beteiligte.forEach( function( el_beteiligter) {
+        el_beteiligter.rolle.forEach( function ( el_rolle ) {
+            if ( el_rolle==="MäzenIn" ) {
+                emit(el_beteiligter.identifier[0], 1);
+            }
+        });
+    });
+  }
+}
+
+### Check Members for multiple Ids ###
+>function(doc) {
+    if( doc.type === "preisausschreiben" ) {
+
+        for ( var i = 0; i < doc.beteiligte.length; i++ ) {
+            if( doc.beteiligte[i].identifier.length > 1  ) {
+                emit( doc._id, doc.beteiligte[i].name);
+            }
+        }
+    }
+}
+
+### Check of Tasks of specific Type ('Performance') ###
+>function(doc) {
+if (doc.type==="preisausschreiben") {
+if (!doc.reduzierteErfassung) {
+var i;
+for (i=0; i<doc.aufgaben.length;i++){
+  if (doc.aufgaben[i].aufgabentyp === "Performance") {
+  emit(null, i);
+    }}}}}
