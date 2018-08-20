@@ -71,6 +71,14 @@ doc.beteiligte.map( function( b ) {
 	  emit([b.identifier], 1);
 } );}}
 
+>function(doc) {
+if(doc.type==="preisausschreiben") {
+  
+ doc.beteiligte.forEach( function(el) {
+ emit( el.identifier[0], 1 );
+ } );
+}}
+
 ### Member of Jury without specific Context ###
 >function(doc) {
 if (doc.type === "preisausschreiben" ) {
@@ -79,7 +87,7 @@ if (doc.type === "preisausschreiben" ) {
  }}
 }
 
-### Frequency of Members with a specific Role ###
+### Frequency of Members with a specific Role ('MäzenIn') ###
 >function(doc) {
   if (doc.type==="preisausschreiben") {
     doc.beteiligte.forEach( function( el_beteiligter) {
