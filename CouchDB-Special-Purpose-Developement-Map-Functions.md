@@ -45,7 +45,7 @@ if (doc.type === "preisausschreiben" ) {
  }}
 }
 
-### ausInst ###
+### check for comments on ausschreibende Institutionen ###
 >function(doc) {
     if( doc.type === "preisausschreiben" ) {
         var temp = false;
@@ -63,3 +63,10 @@ if (doc.type === "preisausschreiben" ) {
         }
     }
 }
+
+### Participants Frequency ###
+>function(doc) {
+if (doc.type==="preisausschreiben") {
+doc.beteiligte.map( function( b ) {
+	  emit([b.identifier], 1);
+} );}}
