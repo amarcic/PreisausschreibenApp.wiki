@@ -73,7 +73,6 @@ doc.beteiligte.map( function( b ) {
 
 >function(doc) {
 if(doc.type==="preisausschreiben") {
-  
  doc.beteiligte.forEach( function(el) {
  emit( el.identifier[0], 1 );
  } );
