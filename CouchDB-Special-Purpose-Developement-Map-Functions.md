@@ -70,3 +70,11 @@ if (doc.type==="preisausschreiben") {
 doc.beteiligte.map( function( b ) {
 	  emit([b.identifier], 1);
 } );}}
+
+### Member of Jury without specific Context ###
+>function(doc) {
+if (doc.type === "preisausschreiben" ) {
+  if (doc.hasOwnProperty('wettbewerbsgliederung') && doc.hasOwnProperty('auszeichnungen') ) {
+   doc.auszeichnungen.forEach( function (t) { t.platzierungen.forEach( function(p) { p.platzierte.forEach( function(i) { emit(doc._id+i, 1); } ) }) } );
+ }}
+}
