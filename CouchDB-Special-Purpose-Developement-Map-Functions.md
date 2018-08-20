@@ -124,3 +124,12 @@ for (i=0; i<doc.aufgaben.length;i++){
 		}
 	}
   }
+
+### Conditions for Participation with Discription ###
+>function(doc) {
+ if (doc.type==="preisausschreiben") {
+  if ( doc.teilnahmevoraussetzungen ) {
+   doc.teilnahmevoraussetzungen.forEach( function (tv) { if ( tv.kriterium.length>1 ) {emit(tv.kriterium, tv.beschreibung); }  } ) 
+  }
+ }
+}
