@@ -56,7 +56,6 @@ if (doc.type === "preisausschreiben" ) {
                 } 
             }
         }
-
         for ( var i = 0; i < doc.beteiligte.length; i++ ) {
             if( doc.beteiligte[i].rolle.indexOf( "Ausschreibende Institution" ) !== -1  ) {
                 emit( doc._id, temp );
