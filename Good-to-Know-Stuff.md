@@ -1,5 +1,5 @@
 # CouchDB
-
+## Speed up List Functions
 There exist several tricks to speed up _list functions. (source: https://stackoverflow.com/questions/38506958/couchdb-slow-list-function)
 1. Make your list and map functions live in two different design docs, to ensure they run in different SpiderMonkey instances.
 1. Send response in large chunks, tens or even hundreds of kilobytes. Find out optimal chunk size: too large chunks are bad in terms of TTFB and memory consumption, small chunks produce IO overhead between SM and Erlang.
