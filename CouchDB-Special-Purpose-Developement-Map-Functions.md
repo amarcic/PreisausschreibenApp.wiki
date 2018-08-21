@@ -140,3 +140,30 @@ for (i=0; i<doc.aufgaben.length;i++){
   }
  }
 }
+
+### Watching for specified Terms ###
+>function(doc) {
+           var tokens;
+	   var terms = ['stil', 'triumph','heroisch', 'jubel', 'heiter',
+		'anmut', 'lebhaft', 'ernst', 'festlich','andacht',
+		'andächtig','komisch','komik','comique','grandios',
+		'magnifique', 'melancholi', 'froh', 'fröhlich','lustig',
+		'wild','mannhaft','kräftig','kraft','volksthüml','volkstüm',
+		'vaterländ','patriotisch','mannhaft',' nation','gefühl',
+		'fühl','stimmung','mood',' lieb','humor','sentiment',
+		'charakterist','pastoral','exoti','türkisch','ungar',
+		'unterhalt','religiös',
+		'erhaben','märchen','stark','stärk','gesund',' rein'];
+           if ( doc.type==="preisausschreiben" ) {
+                var docstring = JSON.stringify( doc );
+                tokens = docstring.replace(/{"(\w+)":|,"(\w+)":/g,",").toLowerCase().split(/[^A-Z0-9\x7f-\xff\-_]+/i);
+                tokens = tokens.sort().filter( function( elm, i, a ) { return !i||elm!=a[i-1];
+                } );
+		for (var j = tokens.length - 1; j>0; j-- ) {
+	          for ( var k = terms.length-1; k>-1; k-- ) {
+                   if (tokens[j].indexOf(terms[k]) !== -1 ) {
+		   emit ( tokens[j], terms[k] );}
+		 }
+		}                
+            }
+        }
