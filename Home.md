@@ -1,6 +1,7 @@
 # Welcome to the PreisausschreibenApp wiki!
 ## Info  
 * musical-competitions.uni-koeln.de
+* https://wiki.uni-koeln.de/cceh/index.php/Projekte/Musikalische_Preisausschreiben
 
 ### CouchDB
 * dev.cceh.uni-koeln.de
