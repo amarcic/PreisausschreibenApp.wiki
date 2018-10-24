@@ -4,7 +4,7 @@
 * https://wiki.uni-koeln.de/cceh/index.php/Projekte/Musikalische_Preisausschreiben
 
 ### CouchDB
-* dev.cceh.uni-koeln.de
+* dev.cceh.uni-koeln.de:5984/preisausschreiben/
 * /var/local/couchdb/
 * Red Hat Init Script: /etc/init.d/couchdb (on dev.cceh.uni-koeln.de)
 * manual start/stop/restart/status: sudo /sbin/service couchdb start|stop|restart|status
