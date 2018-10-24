@@ -7,7 +7,7 @@
 * /var/local/couchdb/
 * Red Hat Init Script: /etc/init.d/couchdb (on dev.cceh.uni-koeln.de)
 * manual start/stop/restart/status: sudo /sbin/service couchdb start|stop|restart|status
-* couchdb installation/configuration/dependencies: see this wiki
+* couchdb installation/configuration/dependencies: see [here](https://github.com/amarcic/PreisausschreibenApp/wiki/Compiling-and-Installing-CouchDB-on-RedHat-from-Source-on-VM-without-root) in this wiki
 
 
 
