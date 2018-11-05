@@ -1,0 +1,2 @@
+when loading documents into elasticsearch with couch2elastic4sync some documents are missing:
+first example 4e01325f487dfba0bb454f4f05201807
