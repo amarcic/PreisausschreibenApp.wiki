@@ -1,4 +1,8 @@
 ## ToDo
+* SustainLife draft read and confirm/change
+* Deployment of index.html and bundle.js from server (instead of couchdb)
+* Licence (CCby) (whole team or core team) (CC for code and CC for data)
+
 * Authentification (for auth workflow with React Router 4 see: https://reacttraining.com/react-router/web/example/auth-workflow) (not needed)
 * Red Hat Init Script (incl. headers) (done)
 * Connect CouchDB to ElasticSearch
