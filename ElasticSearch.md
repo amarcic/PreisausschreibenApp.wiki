@@ -10,7 +10,8 @@ when loading documents into elasticsearch with couch2elastic4sync some documents
 first example 4e01325f487dfba0bb454f4f05201807
 
 ## Mapping
-`
+` 
+
 {
       "contest" : {
         "properties" : {
