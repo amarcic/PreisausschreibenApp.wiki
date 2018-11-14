@@ -243,7 +243,7 @@ first example 4e01325f487dfba0bb454f4f05201807
 }```
 
 ## Date Transformation for Indexing
-`
+```js
 module.exports = function (doc) {
     if (doc.type==="preisausschreiben")
       {
@@ -299,4 +299,4 @@ module.exports = function (doc) {
         }
         return doc;
       }
-    }`
+    }```
