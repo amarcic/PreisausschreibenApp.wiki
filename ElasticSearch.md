@@ -7,7 +7,8 @@
 * curl -XPUT "dev.cceh.uni-koeln.de:10176/couch2/_mapping/contest" -d'
 
 when loading documents into elasticsearch with couch2elastic4sync some documents are missing:
-first example 4e01325f487dfba0bb454f4f05201807
+(first example 4e01325f487dfba0bb454f4f05201807)
+current example ee3c9b5fc20e680849f789a1ae0eb0e2
 
 ## Mapping
 with the following mapping only 2 docs ()
