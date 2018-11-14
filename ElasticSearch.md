@@ -10,8 +10,7 @@ when loading documents into elasticsearch with couch2elastic4sync some documents
 first example 4e01325f487dfba0bb454f4f05201807
 
 ## Mapping
-` 
-
+`
 {
       "contest" : {
         "properties" : {
@@ -244,7 +243,8 @@ first example 4e01325f487dfba0bb454f4f05201807
 }`
 
 ## Date Transformation for Indexing
-`module.exports = function (doc) {
+`
+module.exports = function (doc) {
     if (doc.type==="preisausschreiben")
       {
         if (doc.hasOwnProperty("ereignisse") ) {
