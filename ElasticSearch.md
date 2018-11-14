@@ -278,7 +278,6 @@ module.exports = function (doc) {
                     { events[index].zeit.esDateRange["start"]= event.zeit.von; }
                   } 
                 }
-
                 if(event.zeit.hasOwnProperty("bis")) {
                   var date = event.zeit.bis.split("-");
                   if(!events[index].zeit.hasOwnProperty("esDateRange")) { events[index].zeit["esDateRange"]={}; }
