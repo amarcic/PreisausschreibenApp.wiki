@@ -274,8 +274,7 @@ first example 4e01325f487dfba0bb454f4f05201807
                       events[index].zeit.esDateRange["start"]= date[0]+"-"+date[1]+"-01";
                     } else
                     { events[index].zeit.esDateRange["start"]= event.zeit.von; }
-                  }
-                  
+                  } 
                 }
                 if(event.zeit.hasOwnProperty("bis")) {
                   var date = event.zeit.bis.split("-");
