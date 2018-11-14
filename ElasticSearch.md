@@ -240,3 +240,62 @@ first example 4e01325f487dfba0bb454f4f05201807
         }
       }
 }`
+
+## Date Transformation for Indexing
+`module.exports = function (doc) {
+    if (doc.type==="preisausschreiben")
+      {
+        if (doc.hasOwnProperty("ereignisse") ) {
+          doc["esStart"]="2000-12-31";
+          doc["esEnd"]="1700-01-01";
+          doc.ereignisse.forEach( function(event,index,events) {
+            if(event.hasOwnProperty("zeit")) {
+              if(event.zeit.hasOwnProperty("datum")){
+                var date = event.zeit.datum.split("-");
+                if(date[1]==="00") {
+                  events[index].zeit["esDateRange"]={start: date[0]+"-01-01", end: date[0]+"-12-31"};
+                }
+                else {
+                  if(date[2]==="00") {
+                    events[index].zeit["esDateRange"]={start: date[0]+"-"+date[1]+"-"+"01", end: date[0]+"-"+date[1]+"-"+(date[1]==="04"||date[1]==="06"||date[1]==="09"||date[1]==="11"? "30" : ( date[1]==="02"? "28" : "31" ) )};
+                  }
+                  else {
+                    events[index].zeit["esDateRange"]={start: event.zeit.datum, end: event.zeit.datum};
+                  }
+                } 
+              } else {
+                if(event.zeit.hasOwnProperty("von")) {
+                  var date = event.zeit.von.split("-");
+                  events[index].zeit["esDateRange"]={};
+                  if(date[1]==="00") {
+                    events[index].zeit.esDateRange["start"]= date[0]+"-01-01";
+                  } else {
+                    if(date[2]==="00") {
+                      events[index].zeit.esDateRange["start"]= date[0]+"-"+date[1]+"-01";
+                    } else
+                    { events[index].zeit.esDateRange["start"]= event.zeit.von; }
+                  }
+                  
+                }
+                if(event.zeit.hasOwnProperty("bis")) {
+                  var date = event.zeit.bis.split("-");
+                  if(!events[index].zeit.hasOwnProperty("esDateRange")) { events[index].zeit["esDateRange"]={}; }
+                  if(date[1]==="00") {
+                    events[index].zeit.esDateRange["end"] = date[0]+"-12-31" ;
+                  } else {
+                    if(date[2]==="00") {
+                      events[index].zeit.esDateRange["end"]= date[0]+"-"+date[1]+"-"+(date[1]==="04"||date[1]==="06"||date[1]==="09"||date[1]==="11"? "30" : ( date[1]==="02"? "28" : "31" ) ) ;
+                    } else
+                    { events[index].zeit.esDateRange["end"]= event.zeit.bis; }
+                  }     
+                }
+              }
+            if(events[index].zeit.esDateRange.start<doc.esStart) { doc.esStart=events[index].zeit.esDateRange.start; }
+            if(events[index].zeit.esDateRange.end>doc.esEnd) { doc.esEnd=events[index].zeit.esDateRange.end; }
+            }
+          }
+          );
+        }
+        return doc;
+      }
+    }`
