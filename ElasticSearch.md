@@ -12,7 +12,6 @@ when loading documents into elasticsearch with couch2elastic4sync some documents
 current example ee3c9b5fc20e680849f789a1ae0eb0e2
 
 ## Mapping
-with the following mapping only 2 docs ()
 ```json
 {
       "contest" : {
