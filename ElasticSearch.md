@@ -4,6 +4,7 @@
 
 * curl -XDELETE "dev.cceh.uni-koeln.de:10176/couch3"
 * curl -XPUT "dev.cceh.uni-koeln.de:10176/couch3" -d'{"settings":{"index.mapping.ignore_malformed": true}}' 
+[all malformed data has been corrected; this setting is no longer used]
 * curl -XPUT "dev.cceh.uni-koeln.de:10176/couch2/_mapping/contest" -d'
 
 when loading documents into elasticsearch with couch2elastic4sync some documents are missing:
@@ -245,7 +246,18 @@ with the following mapping only 2 docs ()
 }
 ```
 
-## Date Transformation for Indexing
+## Synchronisation between CouchDB and ElasticSearch
+Node Script couch2elastic4sync is used to load data into ElasticSearch for indexing. Dates are transformed and geodata is added with javascript functions (see below).
+
+### config JSON for couch2elastic4sync
+``` json
+{
+    "database": "http://amarcic:preisausschreiben@dev.cceh.uni-koeln.de:5984/preisausschreiben",
+    "elasticsearch": "http://dev.cceh.uni-koeln.de:10176/couch3/contest",
+    "mapper": "./mappertest.js"
+}
+```
+### Date Transformation for Indexing
 ```js
 module.exports = function (doc) {
     if (doc.type==="preisausschreiben")
