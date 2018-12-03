@@ -8,4 +8,4 @@
 }
 ```
 after that you can go:
-`curl -d @preisausschreibendb.json -H "Content-type: application/json" -X POST http://[couchdburl:port]/[mydatabase]/_bulk_docs`
+`curl -d @preisausschreibendb.json -H "Content-type: application/json" -X POST http://dev.cceh.uni-koeln.de:5984/[newdatabase]/_bulk_docs`
