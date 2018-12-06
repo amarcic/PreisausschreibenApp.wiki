@@ -12,6 +12,7 @@ when loading documents into elasticsearch with couch2elastic4sync some documents
 current example ee3c9b5fc20e680849f789a1ae0eb0e2
 
 ## Mapping
+(the mapping needs to be changed; arrays of objects need to be mapped as type: "nested" ; mapped like this in arrays of objects values loose context of their object; see: https://www.monterail.com/blog/how-to-index-objects-elasticsearch)
 ```json
 {
       "contest" : {
