@@ -252,7 +252,7 @@ Node Script couch2elastic4sync is used to load data into ElasticSearch for index
 ### config JSON for couch2elastic4sync
 ``` json
 {
-    "database": "http://username:coolsecretpassword@dev.cceh.uni-koeln.de:5984/preisausschreiben",
+    "database": "http://dev.cceh.uni-koeln.de:5984/preisausschreiben",
     "elasticsearch": "http://dev.cceh.uni-koeln.de:10176/couch3/contest",
     "mapper": "./mappertest.js"
 }
