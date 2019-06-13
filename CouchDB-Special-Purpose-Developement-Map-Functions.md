@@ -168,7 +168,7 @@ for (i=0; i<doc.aufgaben.length;i++){
             }
         }
 
-### Check 
+### Check if value in array of participants (teilnehmer) for a contribution (leistung) has the same length as a CouchDB identifier
 ```javascript
     function(doc) {
         if (doc.type==="preisausschreiben"&&doc.hasOwnProperty("teilnehmerleistungen")) {
