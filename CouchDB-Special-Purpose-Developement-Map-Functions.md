@@ -169,10 +169,12 @@ for (i=0; i<doc.aufgaben.length;i++){
         }
 
 ### Check 
-`    function(doc) {
+```javascript
+    function(doc) {
         if (doc.type==="preisausschreiben"&&doc.hasOwnProperty("teilnehmerleistungen")) {
            var hit = false;
            doc.teilnehmerleistungen.forEach( function(leistung) { if(leistung.teilnehmer&&Array.isArray(leistung.teilnehmer)) { leistung.teilnehmer.forEach( function(tn) { if(tn.length<32)hit=true  }) } } );
            if (hit) emit(null, 1);
          }
-        }`
+        }
+```
