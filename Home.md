@@ -12,6 +12,7 @@
 * couchdb installation/configuration/dependencies: see [here](https://github.com/amarcic/PreisausschreibenApp/wiki/Compiling-and-Installing-CouchDB-on-RedHat-from-Source-on-VM-without-root) in this wiki
 
 ### ElasticSearch
+* 1.7.6
 
 
 
