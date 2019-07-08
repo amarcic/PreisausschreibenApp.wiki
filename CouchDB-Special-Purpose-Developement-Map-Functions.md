@@ -178,3 +178,28 @@ for (i=0; i<doc.aufgaben.length;i++){
          }
         }
 ```
+
+### all contests belonging to a series
+```javascript
+function(doc) {
+	if(doc.type === "serie") {
+	var i;
+	for ( i=0; i < doc.bezeichnung.length; i++ ) {
+		emit( doc.bezeichnung[i], doc.bezeichnung );
+	}
+	
+	emit ( doc._id, doc.bezeichnung)
+
+	var tokens = doc.bezeichnung;
+
+	tokens = JSON.stringify( tokens );
+	tokens = tokens.toLowerCase().split(/[^A-Z0-9\x7f-\xff\-_]+/i);
+
+	tokens = tokens.sort().filter( function( elm, i, a ) { return !i||elm!=a[i-1]; } );
+
+	tokens.forEach( function( element ) {	
+			emit( element, doc.bezeichnung );
+	} );
+
+	}
+}``` 
